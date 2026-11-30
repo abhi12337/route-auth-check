@@ -1,7 +1,5 @@
 # route-auth-check
 
-> No install needed: [IDOR / route auth checker in the browser](https://aireviewready.in/checks/idor-checker-nextjs/).
-
 A static check for API routes that are **missing authentication or authorization**. AI coding
 tools are good at generating CRUD endpoints and bad at remembering who is allowed to call them.
 route-auth-check reads your Next.js, Node and Python code and finds the routes that:
